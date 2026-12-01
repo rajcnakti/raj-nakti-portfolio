@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Raj Nakti — SEO Analyst</title>
 <meta name="description" content="Raj Nakti, SEO Analyst at Thomas Cook India Group and SOTC. Technical SEO, programmatic SEO, GEO and AI-driven search visibility for travel brands.">
 <!-- TODO: replace with your live URL after deploying -->
@@ -10,269 +10,466 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Raj Nakti — SEO Analyst">
 <meta property="og:description" content="+80% SOTC organic traffic, +25% Thomas Cook organic traffic, +45% AI-driven traffic.">
-<meta name="theme-color" content="#0b1120">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔎</text></svg>">
+<meta name="theme-color" content="#0A0E14">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Raj Nakti","jobTitle":"SEO Analyst","email":"mailto:rajnakti8@gmail.com","telephone":"+918767150025","image":"assets/profile.jpg","sameAs":["https://www.linkedin.com/in/raj-nakti/"],"worksFor":{"@type":"Organization","name":"Thomas Cook India Group / SOTC Travel Ltd"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Mumbai"},"knowsAbout":["Technical SEO","Programmatic SEO","Local SEO","Generative Engine Optimization","AI Search Optimization"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Raj Nakti","jobTitle":"SEO Analyst","email":"mailto:rajnakti8@gmail.com","telephone":"+918767150025","sameAs":["https://www.linkedin.com/in/raj-nakti/"],"worksFor":{"@type":"Organization","name":"Thomas Cook India Group / SOTC Travel Ltd"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Mumbai"},"knowsAbout":["Technical SEO","Programmatic SEO","Local SEO","Generative Engine Optimization","AI Search Optimization"]}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>
-:root{
-  --bg:#0b1120;--side:#0e1527;--card:#0f1729;--line:#1c2740;--text:#e2e8f0;--muted:#94a3b8;--teal:#4ee3c1;--teal-bg:rgba(78,227,193,.1);
-  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-  box-sizing:border-box
-}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.7 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+  :root{
+    --bg:#0A0E14;
+    --bg-soft:#0F151E;
+    --card:#121926;
+    --line:rgba(255,255,255,0.08);
+    --ink:#AEB9C4;
+    --ink-bright:#EDF2F4;
+    --accent:#5EEAD4;
+    --accent-soft:rgba(94,234,212,0.12);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
 
-/* sidebar */
-aside{position:fixed;inset:0 auto 0 0;width:18.5rem;background:var(--side);border-right:1px solid var(--line);padding:calc(3rem + env(safe-area-inset-top,0px)) 2rem calc(2rem + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
-.avatar{position:relative;width:5.6rem;height:5.6rem;border-radius:50%;border:3px solid var(--teal);background:#16223a;display:grid;place-items:center;font-weight:600;font-size:1.6rem;color:var(--teal);overflow:hidden;flex:none}
-.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-aside h1{font-size:1.6rem;font-weight:300;margin:1.4rem 0 .15rem;letter-spacing:-.01em;color:#cbd5e1}
-.role{color:var(--teal);font-weight:500;font-size:.95rem}
-.tag{color:var(--muted);font-size:.9rem;line-height:1.65;margin:1.1rem 0 2rem}
-aside nav{display:flex;flex-direction:column;gap:.35rem;padding-left:1.7rem}
-aside nav a{display:flex;gap:.7rem;align-items:center;text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:500;padding:.55rem .8rem;border-radius:8px}
-aside nav a b{font-family:var(--mono);font-size:.72rem;color:var(--teal)}
-aside nav a:hover{color:var(--text)}
-aside nav a.on{background:var(--teal-bg);color:var(--teal)}
-.social{margin-top:auto;display:flex;gap:.6rem}
-.social a{width:2.4rem;height:2.4rem;border-radius:8px;background:#141d33;border:1px solid var(--line);display:grid;place-items:center;text-decoration:none;font-size:.85rem;color:var(--muted)}
-.social a:hover{color:var(--teal);border-color:var(--teal)}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', Arial, Helvetica, sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px;}
+  h1,h2,h3{color:var(--ink-bright); font-weight:700;}
+  .mono{font-family:'IBM Plex Mono', monospace;}
 
-/* main */
-main{margin-left:18.5rem;padding:3rem 3.5rem 2rem}
-.col{max-width:38.5rem}
-section{padding-bottom:4.5rem}
-.sh{display:flex;align-items:center;gap:.7rem;margin-bottom:2rem}
-.sh span{font-family:var(--mono);font-size:.85rem;color:var(--teal)}
-.sh h2{margin:0;font-size:1.4rem;font-weight:700}
-.sh::after{content:"";flex:1;height:1px;background:var(--line);margin-left:.4rem}
-.lead{margin:0 0 1.5rem;color:#cbd5e1}
-.lead strong{color:#fff;font-weight:600}
-.stats{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.5rem}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;min-width:7.8rem;flex:1}
-.stat b{display:block;font-family:var(--mono);font-size:1.4rem;font-weight:500;color:var(--teal);line-height:1.2;margin-bottom:.3rem}
-.stat span{font-size:.78rem;color:var(--muted)}
-.tools{font-size:.85rem;color:var(--muted);margin:0}.tools b{color:#fff}
+  .layout{display:flex; min-height:100vh;}
 
-/* timeline */
-.tl{position:relative;padding-left:1.4rem}
-.tl::before{content:"";position:absolute;left:.3rem;top:.6rem;bottom:1.5rem;width:1px;background:var(--line)}
-.item{position:relative;margin-bottom:2.2rem}
-.item::before{content:"";position:absolute;left:-1.4rem;top:.4rem;width:.7rem;height:.7rem;border-radius:50%;border:2px solid var(--teal);background:var(--bg)}
-.ih{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:baseline}
-.ih h3{margin:0;font-size:1rem;font-weight:600}
-.ih time{font-family:var(--mono);font-size:.7rem;color:var(--teal);letter-spacing:.04em}
-.org{color:var(--muted);font-size:.9rem;margin:.1rem 0 1rem}
-.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;margin-bottom:.9rem}
-.box h4{margin:0 0 .8rem;font-size:.72rem;font-weight:700;color:var(--teal);letter-spacing:.07em;text-transform:uppercase}
-ul.pts{list-style:none;margin:0;padding:0 0 0 .8rem}
-ul.pts li{position:relative;padding-left:1.1rem;margin-bottom:.45rem;font-size:.88rem;color:var(--muted);line-height:1.6}
-ul.pts li::before{content:"▸";position:absolute;left:0;top:.05rem;color:var(--teal);font-size:.6rem;line-height:2.4}
-ul.pts strong{color:#fff;font-weight:600}
-.item>ul.pts{padding-left:1rem}
+  /* ---------- SIDEBAR ---------- */
+  .sidebar{
+    position:fixed; top:0; left:0; bottom:0;
+    width:340px;
+    padding:56px 40px;
+    display:flex; flex-direction:column;
+    background:var(--bg-soft);
+    border-right:1px solid var(--line);
+    overflow-y:auto;
+  }
+  .sb-photo{
+    width:104px; height:104px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid var(--accent);
+    padding:3px;
+    margin-bottom:22px;
+  }
+  .sb-name{font-size:24px; margin-bottom:4px; color:var(--ink-bright); font-weight:700;}
+  .sb-role{font-size:14px; color:var(--accent); font-weight:600; margin-bottom:14px;}
+  .sb-tagline{font-size:13.5px; color:var(--ink); max-width:32ch; margin-bottom:32px;}
 
-/* skills */
-.sg{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2rem}
-.sg h3{margin:0 0 .8rem;font-size:.72rem;font-weight:700;color:var(--teal);letter-spacing:.07em;text-transform:uppercase}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.8rem}
-.mq{overflow:hidden;margin-top:1.8rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq div{display:flex;gap:.6rem;width:max-content;animation:slide 35s linear infinite}
-.mq span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font-size:.8rem;white-space:nowrap}
-@keyframes slide{to{transform:translateX(calc(-50% - .3rem))}}
+  nav.sb-nav ul{list-style:none; display:flex; flex-direction:column; gap:4px;}
+  nav.sb-nav a{
+    display:flex; align-items:center; gap:10px;
+    padding:9px 10px; border-radius:6px;
+    font-size:13px; font-weight:600; color:var(--ink); letter-spacing:0.02em;
+    transition:color .2s ease, background .2s ease, padding-left .2s ease;
+  }
+  nav.sb-nav a .idx{font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--accent);}
+  nav.sb-nav a:hover{color:var(--ink-bright); padding-left:16px;}
+  nav.sb-nav a.active{color:var(--accent); background:var(--accent-soft); padding-left:16px;}
 
-/* education */
-.edu{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:10px;padding:1.2rem 1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
-.edu h3{margin:0;font-size:1rem;font-weight:600}
-.edu p{margin:.2rem 0 0;font-size:.88rem;color:var(--muted)}
-.edu time{font-family:var(--mono);font-size:.7rem;color:var(--teal)}
-.extra{font-size:.85rem;color:var(--muted);margin:1rem 0 0}.extra b{color:#fff;font-weight:600}
+  .sb-social{margin-top:auto; display:flex; gap:14px; padding-top:32px;}
+  .sb-social a{
+    width:38px; height:38px;
+    border:1px solid var(--line); border-radius:8px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:14px; color:var(--ink);
+    transition:color .2s ease, border-color .2s ease, transform .2s ease;
+  }
+  .sb-social a:hover{color:var(--accent); border-color:var(--accent); transform:translateY(-2px);}
 
-/* clients */
-.cl{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2.2rem 4rem 1.6rem;text-align:center;min-height:15rem}
-.slide{display:none}.slide.on{display:block}
-.logo{display:inline-grid;place-items:center;background:#fff;border-radius:10px;width:12rem;height:5rem;padding:.6rem 1rem;margin-bottom:1rem;font-weight:700;font-size:1rem;color:#1d3f9b;letter-spacing:-.01em}
-.slide p{margin:0 auto 1rem;max-width:20rem;font-size:.85rem;color:var(--muted)}
-.visit{display:inline-block;background:var(--teal);color:#06231d;font-weight:600;font-size:.82rem;border-radius:999px;padding:.45rem 1.1rem;text-decoration:none}
-.arr{position:absolute;top:50%;transform:translateY(-50%);width:2.2rem;height:2.2rem;border-radius:50%;border:0;background:#1a2438;color:var(--muted);cursor:pointer;font-size:1rem}
-.arr:hover{color:var(--teal)}
-.arr.l{left:1rem}.arr.r{right:1rem}
-.dots{display:flex;justify-content:center;gap:.4rem;margin-top:1.1rem}
-.dots button{width:.4rem;height:.4rem;border-radius:50%;border:0;padding:0;background:#33405c;cursor:pointer}
-.dots button.on{background:var(--teal);width:.5rem;height:.5rem}
+  /* ---------- CONTENT ---------- */
+  .content{margin-left:340px; flex:1; padding:64px 64px 100px; max-width:760px;}
 
-.logo img{max-width:100%;max-height:100%;object-fit:contain}
-/* contact */
-.contact p{margin:0 0 1.2rem;color:#cbd5e1;max-width:30rem}
-.pills{display:flex;gap:.7rem;flex-wrap:wrap}
-.pills a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-size:.85rem;text-decoration:none;font-weight:500}
-.pills a:hover{border-color:var(--teal);color:var(--teal)}
-footer{color:var(--muted);font-size:.8rem;padding-top:1rem}
+  .sec-title{display:flex; align-items:center; gap:14px; font-size:13px; margin-bottom:28px;}
+  .sec-title .idx{color:var(--accent);}
+  .sec-title h2{font-size:22px; white-space:nowrap;}
+  .sec-title .rule{flex:1; height:1px; background:var(--line);}
 
-@media(max-width:860px){
-  aside{position:static;width:auto;border:0;border-bottom:1px solid var(--line);padding:calc(1.5rem + env(safe-area-inset-top,0px)) 1.25rem 1.25rem}
-  aside nav{flex-direction:row;overflow-x:auto;padding:0;margin-top:-.5rem}
-  aside nav a{white-space:nowrap}
-  .social{margin-top:1rem}
-  main{margin-left:0;padding:2rem 1.25rem}
-  .sg{grid-template-columns:1fr}
-  .cl{padding:2rem 3.2rem 1.4rem}
-}
-@media(prefers-reduced-motion:reduce){.mq div{animation:none}html{scroll-behavior:auto}}
+  section{padding-top:8px; padding-bottom:76px; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+
+  .lead{font-size:15.5px; color:var(--ink); max-width:62ch; margin-bottom:26px;}
+  .lead b{color:var(--ink-bright); font-weight:600;}
+
+  .metric-row{display:flex; flex-wrap:wrap; gap:14px; margin-bottom:26px;}
+  .metric{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 20px; min-width:130px;}
+  .metric .num{font-family:'IBM Plex Mono', monospace; font-size:22px; color:var(--accent); font-weight:600;}
+  .metric .label{font-size:12px; color:var(--ink); margin-top:4px;}
+
+  .tools-line{font-size:13px; color:var(--ink); margin-bottom:8px;}
+  .tools-line b{color:var(--ink-bright);}
+
+  /* ---------- EXPERIENCE ---------- */
+  .role{position:relative; padding-left:26px; margin-bottom:40px;}
+  .role:last-child{margin-bottom:0;}
+  .role::before{content:""; position:absolute; left:0; top:6px; width:10px; height:10px; border-radius:50%; border:2px solid var(--accent); background:var(--bg);}
+  .role::after{content:""; position:absolute; left:4px; top:18px; bottom:-40px; width:1px; background:var(--line);}
+  .role:last-child::after{display:none;}
+  .role-top{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 16px; margin-bottom:2px;}
+  .role-title{font-size:16px; font-weight:700; color:var(--ink-bright);}
+  .role-date{font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--accent);}
+  .role-org{font-size:13.5px; color:var(--ink); margin-bottom:14px;}
+  .client-block{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px 18px; margin-top:12px;}
+  .client-name{font-size:12px; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); font-weight:700; margin-bottom:8px;}
+  ul.bullets{list-style:none; display:flex; flex-direction:column; gap:6px;}
+  ul.bullets li{position:relative; padding-left:16px; font-size:13.5px; color:var(--ink);}
+  ul.bullets li::before{content:"▸"; position:absolute; left:0; color:var(--accent); font-size:11px; top:2px;}
+  ul.bullets li b{color:var(--ink-bright); font-weight:600;}
+
+  /* ---------- SKILLS ---------- */
+  .skill-groups{display:grid; grid-template-columns:1fr 1fr; gap:22px 32px; margin-bottom:26px;}
+  .skill-group h3{font-size:11.5px; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); margin-bottom:10px;}
+  .chip-row{display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{font-size:12.5px; padding:6px 12px; background:var(--card); border:1px solid var(--line); border-radius:100px; color:var(--ink-bright);}
+
+  .marquee-outer{overflow:hidden; -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);}
+  .marquee-track{display:flex; gap:10px; width:max-content; animation:scrollLeft 22s linear infinite;}
+  .marquee-outer:hover .marquee-track{animation-play-state:paused;}
+  @keyframes scrollLeft{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+
+  /* ---------- EDUCATION ---------- */
+  .edu-card{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:8px; padding:18px 20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 20px;}
+  .edu-extra{margin-top:16px; font-size:13px; color:var(--ink);}
+  .edu-extra b{color:var(--ink-bright);}
+
+  /* ---------- CLIENTS ---------- */
+  #clientsCarousel{border-radius:12px; overflow:hidden; border:1px solid var(--line);}
+  .client-slide{background:var(--bg-soft); padding:48px 24px; display:flex; flex-direction:column; align-items:center; text-align:center; min-height:210px;}
+  .client-logo-box{background:#fff; border-radius:10px; padding:16px 26px; margin-bottom:16px; min-width:180px; min-height:64px; display:flex; align-items:center; justify-content:center;}
+  .client-logo-box img{max-height:36px; max-width:200px; object-fit:contain;}
+  .client-slide .client-desc{font-size:13px; color:var(--ink); max-width:42ch; margin-bottom:16px;}
+  .client-visit{display:inline-flex; gap:6px; padding:8px 18px; background:var(--accent); color:#04231F !important; border-radius:100px; font-size:12.5px; font-weight:700;}
+  #clientsCarousel .carousel-indicators [data-bs-target]{background-color:var(--accent); width:7px; height:7px; border-radius:50%; opacity:0.4;}
+  #clientsCarousel .carousel-indicators .active{opacity:1;}
+  #clientsCarousel .carousel-control-prev-icon, #clientsCarousel .carousel-control-next-icon{background-color:rgba(255,255,255,0.12); border-radius:50%; padding:12px; background-size:14px;}
+
+  /* ---------- CONTACT ---------- */
+  #contact{padding-bottom:80px;}
+  .contact-cta{font-size:15px; color:var(--ink); max-width:52ch; margin-bottom:22px;}
+  .contact-links{display:flex; flex-wrap:wrap; gap:12px;}
+  .contact-pill{padding:10px 18px; background:var(--card); border:1px solid var(--line); border-radius:100px; font-size:13px; color:var(--ink-bright);}
+  .contact-pill:hover{border-color:var(--accent); color:var(--accent);}
+  .foot{margin-top:48px; font-size:12px; color:var(--ink);}
+
+  /* ---------- SCROLL REVEAL ---------- */
+  .reveal{opacity:0; transform:translateY(20px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.is-visible{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1 !important; transform:none !important;}
+    .marquee-track{animation:none;}
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:900px){
+    .layout{flex-direction:column;}
+    .sidebar{position:sticky; top:0; z-index:50; width:100%; height:auto; flex-direction:column; align-items:stretch; padding:18px 20px 0; gap:0;}
+    .sb-photo{width:56px; height:56px; margin-bottom:0;}
+    .sb-name{font-size:17px; margin-bottom:1px;}
+    .sb-role{font-size:12px; margin-bottom:0;}
+    .sb-tagline{display:none;}
+    .sb-top-row{display:flex; align-items:center; gap:12px;}
+    .sb-social{order:-1; margin-top:0; margin-left:auto; padding-top:0; gap:8px; position:absolute; top:18px; right:20px;}
+    .sb-social a{width:32px; height:32px; font-size:12px;}
+    nav.sb-nav{display:block; margin-top:14px; border-top:1px solid var(--line); overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none;}
+    nav.sb-nav::-webkit-scrollbar{display:none;}
+    nav.sb-nav ul{flex-direction:row; gap:2px; padding:8px 0; width:max-content;}
+    nav.sb-nav a{padding:7px 12px; white-space:nowrap;}
+    nav.sb-nav a:hover, nav.sb-nav a.active{padding-left:12px;}
+    .content{margin-left:0; padding:32px 18px 60px;}
+    .skill-groups{grid-template-columns:1fr;}
+    .metric-row{gap:8px;}
+    .role::after{display:none;}
+  }
+  @media (max-width:480px){
+    .content{padding:24px 14px 50px;}
+    .sec-title h2{font-size:19px;}
+    .lead{font-size:14px;}
+    .metric{padding:12px 14px; min-width:112px;}
+    .metric .num{font-size:19px;}
+    section{padding-bottom:52px;}
+    .role-top{flex-direction:column; align-items:flex-start; gap:4px;}
+    .client-block{padding:13px 14px;}
+    .client-slide{padding:32px 14px; min-height:auto;}
+    .client-logo-box{min-width:0; width:100%; padding:14px 16px;}
+    .client-logo-box img{max-height:30px;}
+    #clientsCarousel .carousel-control-prev, #clientsCarousel .carousel-control-next{width:32px;}
+    .contact-links{flex-direction:column; align-items:flex-start;}
+    .contact-pill{width:100%; text-align:center;}
+    .chip{font-size:11.5px; padding:5px 10px;}
+  }
 </style>
 </head>
 <body>
-<aside>
-  <div class="avatar" aria-hidden="false">RN<img src="https://rajcnakti.github.io/raj-nakti-portfolio/profile.jpg" alt="Raj Nakti" onerror="this.remove()"></div>
-  <h1>Raj Nakti</h1>
-  <div class="role">SEO Analyst</div>
-  <p class="tag">Technical SEO, programmatic SEO, and AI-driven search visibility for travel &amp; tourism brands.</p>
-  <nav aria-label="Sections" id="nav">
-    <a href="#about" class="on"><b>01</b>About</a>
-    <a href="#experience"><b>02</b>Experience</a>
-    <a href="#skills"><b>03</b>Skills</a>
-    <a href="#education"><b>04</b>Education</a>
-    <a href="#clients"><b>05</b>Clients</a>
-    <a href="#contact"><b>06</b>Contact</a>
-  </nav>
-  <div class="social">
-    <a href="mailto:rajnakti8@gmail.com" aria-label="Email" title="Email">✉</a>
-    <a href="tel:+918767150025" aria-label="Phone" title="Phone">☎</a>
-    <a href="https://www.linkedin.com/in/raj-nakti/" aria-label="LinkedIn" title="LinkedIn">in</a>
-  </div>
-</aside>
 
-<main><div class="col">
-  <section id="about">
-    <div class="sh"><span>01.</span><h2>About</h2></div>
-    <p class="lead">Results-driven SEO Analyst with <strong>4+ years</strong> of experience in <strong>technical SEO</strong>, <strong>programmatic SEO</strong>, and <strong>AI search optimization</strong> for Thomas Cook India Group and SOTC. I work with product, tech, content and UX teams to turn audits into shipped fixes and scalable organic growth.</p>
-    <div class="stats">
-      <div class="stat"><b>+80%</b><span>SOTC organic traffic</span></div>
-      <div class="stat"><b>+25%</b><span>Thomas Cook organic</span></div>
-      <div class="stat"><b>+45%</b><span>AI-driven traffic</span></div>
-      <div class="stat"><b>70%</b><span>GEO visibility</span></div>
-    </div>
-    <p class="tools"><b>Tools:</b> GA4 · Search Console · Semrush · Ahrefs · Screaming Frog · ChatGPT / Gemini / Claude</p>
-  </section>
+<div class="layout">
 
-  <section id="experience">
-    <div class="sh"><span>02.</span><h2>Experience</h2></div>
-    <div class="tl">
-      <div class="item">
-        <div class="ih"><h3>SEO Analyst</h3><time>NOV 2022 — PRESENT</time></div>
-        <p class="org">Thomas Cook India Group / SOTC Travel Ltd</p>
-        <div class="box"><h4>Project — Holidays (Thomas Cook &amp; SOTC)</h4><ul class="pts">
-          <li>Grew SOTC organic traffic <strong>80%</strong> and Thomas Cook organic traffic <strong>25%</strong>, supporting Thomas Cook India past <strong>1 million organic visits</strong>.</li>
-          <li><strong>Recovered SOTC from a Google algorithm penalty</strong> and restored keyword rankings.</li>
-          <li>Improved organic CTR <strong>20%</strong> and cut bounce rate from <strong>33% to 28%</strong>.</li>
-          <li>Raised SOTC Domain Authority from <strong>38 to 42</strong> through link building.</li>
-          <li>Lifted AI-driven traffic <strong>45%</strong> and GEO visibility to <strong>70%</strong> through LLM optimization.</li></ul></div>
-        <div class="box"><h4>Project — Flights</h4><ul class="pts">
-          <li>Supported scalable flight route pages using dynamic metadata, templated content, keyword mapping and schema.</li>
-          <li>Validated heading structure, canonicals and indexability.</li></ul></div>
-        <div class="box"><h4>Project — Forex</h4><ul class="pts">
-          <li>Ran SEO, AEO and GEO work across currency rates, Forex locations, money transfer and currency pages.</li>
-          <li>Contributed to a quarter with <strong>+17.8% organic clicks</strong> and <strong>+26.7% CTR</strong>.</li></ul></div>
-        <div class="box"><h4>Project — Spiritual Travel &amp; Tourism</h4><ul class="pts">
-          <li>Keyword research, page creation, content architecture and internal linking for Spiritual Yatra, Holy Shrines, Divine Heritage, Varanasi and 50+ more.</li></ul></div>
-        <div class="box"><h4>Project — Technical SEO &amp; Migration</h4><ul class="pts">
-          <li>Audited crawlability, indexation, JavaScript rendering, Core Web Vitals, metadata, redirects and schema.</li>
-          <li>Completed blog subdomain migrations for Thomas Cook and SOTC with <strong>zero reported ranking loss</strong>.</li>
-          <li>Managed SEO bug tracking, UAT and production validation with product and tech teams.</li>
-          <li>Contributed to AEO, GEO and AI Overview visibility, and UI/UX audits that bring SEO into design and navigation.</li></ul></div>
+  <aside class="sidebar">
+    <div class="sb-top-row">
+      <img class="sb-photo" src="https://rajcnakti.github.io/raj-nakti-portfolio/profile.jpg" width="104" height="104" alt="Raj Nakti" />
+      <div>
+        <div class="sb-name">Raj Nakti</div>
+        <div class="sb-role">SEO Analyst</div>
       </div>
-      <div class="item">
-        <div class="ih"><h3>Content &amp; SEO Executive</h3><time>OCT 2018 — OCT 2022</time></div>
-        <p class="org">Quess Corp Ltd</p>
-        <ul class="pts">
+    </div>
+    <p class="sb-tagline">Technical SEO, programmatic SEO, and AI-driven search visibility for travel &amp; tourism brands.</p>
+
+    <nav class="sb-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#about"><span class="idx mono">01</span> About</a></li>
+        <li><a href="#experience"><span class="idx mono">02</span> Experience</a></li>
+        <li><a href="#skills"><span class="idx mono">03</span> Skills</a></li>
+        <li><a href="#education"><span class="idx mono">04</span> Education</a></li>
+        <li><a href="#clients"><span class="idx mono">05</span> Clients</a></li>
+        <li><a href="#contact"><span class="idx mono">06</span> Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="sb-social">
+      <a href="mailto:rajnakti8@gmail.com" aria-label="Email" title="Email">✉</a>
+      <a href="tel:+918767150025" aria-label="Phone" title="Phone">☎</a>
+      <a href="https://www.linkedin.com/in/raj-nakti/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">in</a>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <section id="about" class="reveal">
+      <div class="sec-title"><span class="idx mono">01.</span><h2>About</h2><div class="rule"></div></div>
+      <p class="lead">Results-driven SEO Analyst with <b>4+ years</b> of experience in <b>technical SEO</b>, <b>programmatic SEO</b>, and <b>AI search optimization</b> for Thomas Cook India Group and SOTC — working with product, tech, content and UX teams to turn audits into shipped fixes and scalable organic growth.</p>
+
+      <div class="metric-row">
+        <div class="metric"><div class="num">+80%</div><div class="label">SOTC organic traffic</div></div>
+        <div class="metric"><div class="num">+25%</div><div class="label">Thomas Cook organic</div></div>
+        <div class="metric"><div class="num">+45%</div><div class="label">AI-driven traffic</div></div>
+        <div class="metric"><div class="num">70%</div><div class="label">GEO visibility</div></div>
+      </div>
+
+      <p class="tools-line"><b>Tools:</b> GA4 · Search Console · Semrush · Ahrefs · Screaming Frog · ChatGPT / Gemini / Claude</p>
+    </section>
+
+    <section id="experience" class="reveal">
+      <div class="sec-title"><span class="idx mono">02.</span><h2>Experience</h2><div class="rule"></div></div>
+
+      <div class="role">
+        <div class="role-top"><span class="role-title">SEO Analyst</span><span class="role-date">NOV 2022 — PRESENT</span></div>
+        <div class="role-org">Thomas Cook India Group / SOTC Travel Ltd</div>
+
+        <div class="client-block">
+          <div class="client-name">Project — Holidays (Thomas Cook &amp; SOTC)</div>
+          <ul class="bullets">
+            <li>Grew SOTC organic traffic <b>80%</b> and Thomas Cook organic traffic <b>25%</b>, supporting Thomas Cook India past <b>1 million organic visits</b>.</li>
+            <li><b>Recovered SOTC from a Google algorithm penalty</b> and restored keyword rankings.</li>
+            <li>Improved organic CTR <b>20%</b> and cut bounce rate from <b>33% to 28%</b>.</li>
+            <li>Raised SOTC Domain Authority from <b>38 to 42</b> through link building.</li>
+            <li>Lifted AI-driven traffic <b>45%</b> and GEO visibility to <b>70%</b> through LLM optimization.</li>
+          </ul>
+        </div>
+
+        <div class="client-block">
+          <div class="client-name">Project — Flights</div>
+          <ul class="bullets">
+            <li>Supported scalable flight route pages using dynamic metadata, templated content, keyword mapping and schema.</li>
+            <li>Validated heading structure, canonicals and indexability.</li>
+          </ul>
+        </div>
+
+        <div class="client-block">
+          <div class="client-name">Project — Forex</div>
+          <ul class="bullets">
+            <li>Ran SEO, AEO and GEO work across currency rates, Forex locations, money transfer and currency pages.</li>
+            <li>Contributed to a quarter with <b>+17.8% organic clicks</b> and <b>+26.7% CTR</b>.</li>
+          </ul>
+        </div>
+
+        <div class="client-block">
+          <div class="client-name">Project — Spiritual Travel &amp; Tourism</div>
+          <ul class="bullets">
+            <li>Keyword research, page creation, content architecture and internal linking for Spiritual Yatra, Holy Shrines, Divine Heritage, Varanasi and 50+ more.</li>
+          </ul>
+        </div>
+
+        <div class="client-block">
+          <div class="client-name">Project — Technical SEO &amp; Migration</div>
+          <ul class="bullets">
+            <li>Audited crawlability, indexation, JavaScript rendering, Core Web Vitals, metadata, redirects and schema.</li>
+            <li>Completed blog subdomain migrations for Thomas Cook and SOTC with <b>zero reported ranking loss</b>.</li>
+            <li>Managed SEO bug tracking, UAT and production validation with product and tech teams.</li>
+            <li>Contributed to AEO, GEO and AI Overview visibility, and UI/UX audits that bring SEO into design and navigation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <div class="role-top"><span class="role-title">Content &amp; SEO Executive</span><span class="role-date">OCT 2018 — OCT 2022</span></div>
+        <div class="role-org">Quess Corp Ltd</div>
+        <ul class="bullets">
           <li>Managed content across SOTC and Thomas Cook websites on Astra, WordPress and Open CMS.</li>
           <li>Maintained holiday packages, product pages, offers, flights and hotel listings in line with SEO strategy.</li>
           <li>Handled on-page SEO: meta titles and descriptions, internal linking and content accuracy checks.</li>
-          <li>Updated tourism guides and blogs, and edited front-end HTML for store and contact details.</li></ul>
+          <li>Updated tourism guides and blogs, and edited front-end HTML for store and contact details.</li>
+        </ul>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="skills">
-    <div class="sh"><span>03.</span><h2>Skills</h2></div>
-    <div class="sg">
-      <div><h3>SEO &amp; Analytics</h3><ul class="chips"><li>GA4</li><li>Google Search Console</li><li>Semrush</li><li>Ahrefs</li><li>Screaming Frog</li><li>Keyword Planner</li><li>Microsoft Clarity</li></ul></div>
-      <div><h3>AI Tools</h3><ul class="chips"><li>ChatGPT</li><li>Gemini</li><li>Claude</li><li>RankBrain.ai</li><li>Otterly.ai</li></ul></div>
-      <div><h3>Technical</h3><ul class="chips"><li>HTML</li><li>Core Web Vitals</li><li>JSON-LD</li><li>Schema</li><li>WordPress</li><li>OpenCMS</li></ul></div>
-      <div><h3>Languages</h3><ul class="chips"><li>English</li><li>Hindi</li><li>Marathi</li></ul></div>
-    </div>
-    <div class="mq" aria-hidden="true"><div id="mq"></div></div>
-  </section>
+    <section id="skills" class="reveal">
+      <div class="sec-title"><span class="idx mono">03.</span><h2>Skills</h2><div class="rule"></div></div>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>SEO &amp; Analytics</h3>
+          <div class="chip-row">
+            <span class="chip">GA4</span><span class="chip">Google Search Console</span><span class="chip">Semrush</span><span class="chip">Ahrefs</span><span class="chip">Screaming Frog</span><span class="chip">Keyword Planner</span><span class="chip">Microsoft Clarity</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>AI Tools</h3>
+          <div class="chip-row">
+            <span class="chip">ChatGPT</span><span class="chip">Gemini</span><span class="chip">Claude</span><span class="chip">RankBrain.ai</span><span class="chip">Otterly.ai</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Technical</h3>
+          <div class="chip-row">
+            <span class="chip">HTML</span><span class="chip">Core Web Vitals</span><span class="chip">JSON-LD</span><span class="chip">Schema</span><span class="chip">WordPress</span><span class="chip">OpenCMS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="chip-row">
+            <span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Marathi</span>
+          </div>
+        </div>
+      </div>
 
-  <section id="education">
-    <div class="sh"><span>04.</span><h2>Education</h2></div>
-    <div class="edu">
-      <div><h3>Bachelor of Commerce</h3><p>University of Mumbai</p></div>
-      <time>JUN 2015 — MAY 2018</time>
-    </div>
-    <p class="extra"><b>Certifications:</b> Complete SEO Training – AI SEO Masterclass · Technical SEO Course with Bastian Grimm · Google Analytics for Beginners (Google)</p>
-    <p class="extra"><b>Award:</b> Outstanding Performer, 2023</p>
-  </section>
+      <div class="marquee-outer" aria-hidden="true">
+        <div class="marquee-track" id="mq"></div>
+      </div>
+    </section>
 
-  <section id="clients">
-    <div class="sh"><span>05.</span><h2>Clients</h2></div>
-    <div class="cl" aria-roledescription="carousel" aria-label="Clients">
-      <button class="arr l" id="prev" type="button" aria-label="Previous client">‹</button>
-      <div class="slide on"><div class="logo"><img src="https://rajcnakti.github.io/raj-nakti-portfolio/thomas-cook.png" alt="Thomas Cook logo" onerror="this.replaceWith(document.createTextNode('Thomas Cook'))"></div><p>Holidays — keyword targeting, content optimization, technical audits and GEO/AI Overview visibility.</p><a class="visit" href="https://www.thomascook.in/" rel="noopener">Visit Website ↗</a></div>
-      <div class="slide"><div class="logo"><img src="https://rajcnakti.github.io/raj-nakti-portfolio/sotc.png" alt="SOTC logo" onerror="this.replaceWith(document.createTextNode('SOTC'))"></div><p>Holidays — penalty recovery, link building and 80% organic traffic growth.</p><a class="visit" href="https://www.sotc.in/" rel="noopener">Visit Website ↗</a></div>
-      <div class="slide"><div class="logo"><img src="https://rajcnakti.github.io/raj-nakti-portfolio/thomas-cook.png" alt="Thomas Cook Flights logo" onerror="this.replaceWith(document.createTextNode('TC Flights'))"></div><p>Programmatic flight route pages with dynamic metadata and schema.</p><a class="visit" href="https://www.thomascook.in/flights" rel="noopener">Visit Website ↗</a></div>
-      <div class="slide"><div class="logo"><img src="https://rajcnakti.github.io/raj-nakti-portfolio/thomas-cook.png" alt="Thomas Cook Forex logo" onerror="this.replaceWith(document.createTextNode('TC Forex'))"></div><p>SEO, AEO and GEO for currency rates, Forex locations and money transfer pages.</p><a class="visit" href="https://www.thomascook.in/foreign-exchange" rel="noopener">Visit Website ↗</a></div>
-      <button class="arr r" id="next" type="button" aria-label="Next client">›</button>
-      <div class="dots" id="dots"></div>
-    </div>
-  </section>
+    <section id="education" class="reveal">
+      <div class="sec-title"><span class="idx mono">04.</span><h2>Education</h2><div class="rule"></div></div>
+      <div class="edu-card">
+        <div>
+          <div class="role-title">Bachelor of Commerce</div>
+          <div class="role-org" style="margin-bottom:0;">University of Mumbai</div>
+        </div>
+        <div class="role-date">JUN 2015 — MAY 2018</div>
+      </div>
+      <p class="edu-extra"><b>Certifications:</b> Complete SEO Training – AI SEO Masterclass · Technical SEO Course with Bastian Grimm · Google Analytics for Beginners (Google)</p>
+      <p class="edu-extra" style="margin-top:6px;"><b>Award:</b> Outstanding Performer, 2023</p>
+    </section>
 
-  <section id="contact" class="contact">
-    <div class="sh"><span>06.</span><h2>Contact</h2></div>
-    <p>Open to SEO roles, audits and projects — feel free to reach out.</p>
-    <div class="pills">
-      <a href="mailto:rajnakti8@gmail.com">rajnakti8@gmail.com</a>
-      <a href="tel:+918767150025">+91 8767150025</a>
-      <a href="https://www.linkedin.com/in/raj-nakti/">LinkedIn</a>
-    </div>
-  </section>
-  <footer>© <span id="yr">2026</span> Raj Nakti</footer>
-</div></main>
+    <section id="clients" class="reveal">
+      <div class="sec-title"><span class="idx mono">05.</span><h2>Clients</h2><div class="rule"></div></div>
 
+      <div id="clientsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3200">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#clientsCarousel" data-bs-slide-to="0" class="active" aria-label="Thomas Cook India"></button>
+          <button type="button" data-bs-target="#clientsCarousel" data-bs-slide-to="1" aria-label="SOTC"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="client-slide">
+              <div class="client-logo-box"><img src="https://rajcnakti.github.io/raj-nakti-portfolio/thomas-cook.png" alt="Thomas Cook logo" /></div>
+              <p class="client-desc">Holidays, Flights, Forex and Spiritual Travel — technical audits, programmatic pages, GEO and AI Overview visibility.</p>
+              <a class="client-visit" href="https://www.thomascook.in/" target="_blank" rel="noopener">Visit Website ↗</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="client-slide">
+              <div class="client-logo-box"><img src="https://rajcnakti.github.io/raj-nakti-portfolio/sotc.png" alt="SOTC logo" /></div>
+              <p class="client-desc">Holidays — Google penalty recovery, link building and 80% organic traffic growth.</p>
+              <a class="client-visit" href="https://www.sotc.in/" target="_blank" rel="noopener">Visit Website ↗</a>
+            </div>
+          </div>
+		  <div class="carousel-item">
+            <div class="client-slide">
+              <div class="client-logo-box"><img src="assets/logos/sotc.png" alt="SOTC logo" /></div>
+              <p class="client-desc">Holidays — Google penalty recovery, link building and 80% organic traffic growth.</p>
+              <a class="client-visit" href="https://www.sotc.in/" target="_blank" rel="noopener">Visit Website ↗</a>
+            </div>
+          </div>
+		  <div class="carousel-item">
+            <div class="client-slide">
+              <div class="client-logo-box"><img src="assets/logos/sotc.png" alt="SOTC logo" /></div>
+              <p class="client-desc">Holidays — Google penalty recovery, link building and 80% organic traffic growth.</p>
+              <a class="client-visit" href="https://www.sotc.in/" target="_blank" rel="noopener">Visit Website ↗</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#clientsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#clientsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="sec-title"><span class="idx mono">06.</span><h2>Contact</h2><div class="rule"></div></div>
+      <p class="contact-cta">Open to SEO roles, audits, and projects — feel free to reach out.</p>
+      <div class="contact-links">
+        <a class="contact-pill" href="mailto:rajnakti8@gmail.com">rajnakti8@gmail.com</a>
+        <a class="contact-pill" href="tel:+918767150025">+91 8767150025</a>
+        <a class="contact-pill" href="https://www.linkedin.com/in/raj-nakti/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="foot">© <span id="yr">2026</span> Raj Nakti</p>
+    </section>
+
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
-(function(){
-  // skills marquee
-  var items=['GA4','Google Search Console','Semrush','Ahrefs','Screaming Frog','Keyword Planner','ChatGPT','Gemini','Claude','Otterly.ai','JSON-LD','WordPress'];
-  var h=items.map(function(i){return '<span>'+i+'</span>'}).join('');
-  document.getElementById('mq').innerHTML=h+h;
+  // skills marquee (list repeated twice for a seamless loop)
+  var chips=['GA4','Google Search Console','Semrush','Ahrefs','Screaming Frog','Keyword Planner','Microsoft Clarity','ChatGPT','Gemini','Claude','RankBrain.ai','Otterly.ai','HTML','JSON-LD','WordPress','OpenCMS'];
+  var chipHtml=chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  document.getElementById('mq').innerHTML=chipHtml+chipHtml;
 
-  // clients carousel
-  var slides=[].slice.call(document.querySelectorAll('.slide')),dots=document.getElementById('dots'),n=0;
-  slides.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Client '+(i+1));b.onclick=function(){go(i)};dots.appendChild(b)});
-  function go(i){n=(i+slides.length)%slides.length;slides.forEach(function(s,k){s.classList.toggle('on',k===n)});[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===n)})}
-  document.getElementById('prev').onclick=function(){go(n-1)};
-  document.getElementById('next').onclick=function(){go(n+1)};
-  go(0);
-
-  // active nav link
-  var links=[].slice.call(document.querySelectorAll('#nav a'));
-  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  function spy(){
-    var y=window.scrollY+window.innerHeight*0.3,cur=0;
-    secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
-    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
-  }
-  addEventListener('scroll',spy,{passive:true});spy();
   document.getElementById('yr').textContent=new Date().getFullYear();
-})();
+
+  // scroll reveal
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  }
+
+  // active nav link on scroll
+  var navLinks = document.querySelectorAll('nav.sb-nav a');
+  var sections = document.querySelectorAll('main.content section');
+  if('IntersectionObserver' in window && navLinks.length){
+    var navIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        var link = document.querySelector('nav.sb-nav a[href="#' + entry.target.id + '"]');
+        if(!link) return;
+        if(entry.isIntersecting){
+          navLinks.forEach(function(l){ l.classList.remove('active'); });
+          link.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px', threshold:0});
+    sections.forEach(function(sec){ navIo.observe(sec); });
+  }
 </script>
 </body>
 </html>
